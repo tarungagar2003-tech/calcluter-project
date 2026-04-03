@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="card">
+
+      <label for="data-A">Enter the value of A</label>
+      <input type="text" id="data-A" placeholder="Enter the value of A">
+
+      <label for="data-B">Enter the value of B</label>
+      <input type="text" id="data-B" placeholder="Enter the value of B">
+
+      <div class="buttons">
+        <button onclick="addition()">Add</button>
+        <button onclick="subtraction()">Sub</button>
+        <button onclick="multiplication()">Mul</button>
+      </div>
+
+      <div class="result">
+        <div id="inputdata"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
